@@ -90,9 +90,12 @@ svg text { fill: var(--ink); font-size: 11px; font-weight: 600; font-family: sys
 /* Results */
 .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
 .results > div { border: var(--bw) solid var(--ink); padding: 10px 4px; background: var(--paper); }
-.results .link { font-size: .78rem; text-transform: uppercase; letter-spacing: .02em; }
-@media (max-width: 350px) { .results .link { font-size: .7rem; letter-spacing: 0; } } /* "Développement" on the smallest phones */
+.results .link { font-size: .78rem; text-transform: uppercase; letter-spacing: .02em; overflow-wrap: anywhere; }
 .val { font-size: 1.9rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.15; white-space: nowrap; margin-top: 4px; }
+@media (max-width: 350px) { /* the smallest phones, whatever their font */
+  .results .link { font-size: .7rem; letter-spacing: 0; }
+  .val { font-size: 1.5rem; }
+}
 .val small { font-size: .8rem; font-weight: 700; color: var(--muted); }
 .sub { font-size: .72rem; font-weight: 600; color: var(--muted); }
 .ambi-text { color: var(--ambi) !important; }
