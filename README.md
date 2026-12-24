@@ -46,7 +46,7 @@ Plain HTML, CSS and JavaScript modules, with no dependencies and no build step.
 
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000
-npm test                       # node --test, calculation tests
+npm test                       # node --test: the calculations, then the page in a real browser
 ```
 
 The code is a clean rewrite; no code or images from surplace.fr are included.
